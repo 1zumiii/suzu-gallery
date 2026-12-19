@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Suzu 画廊外观条目（themes/<id>/theme.json）",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "author",
+    "version",
+    "minAppVersion"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "与目录名相同，发布后不再改"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "minAppVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "license": {
+      "type": "string",
+      "description": "选填，SPDX 标识"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 20
+      },
+      "uniqueItems": true
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "packageDigest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "选填，签名时必填：外观包指纹，算法见 schemas/package.md，用 scripts/pack.py --digest 计算"
+    },
+    "contentDigest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "选填：旧版 App 的内容指纹，只用来认出用户本机升级前手动导入的同一外观，不参与验签"
+    },
+    "signature": {
+      "type": "string",
+      "description": "选填，只有官方外观有：官方 Ed25519 私钥对 packageDigest 的 UTF-8 字节的签名，Base64。打包时写入包内 signature.txt，App 据此显示官方标识"
+    }
+  },
+  "dependentRequired": {
+    "signature": [
+      "contentDigest"
+    ]
+  }
+}

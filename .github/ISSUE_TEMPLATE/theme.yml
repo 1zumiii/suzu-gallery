@@ -1,0 +1,43 @@
+name: 分享你的主题包
+description: 把从 Suzu 导出的主题包分享到方寸画廊
+title: "[主题包分享] "
+labels: ["主题包分享"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 主题包名称
+      description: 不超过 40 个字
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者名
+      description: 显示在卡片上
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 简介
+      description: 一两句话介绍这个主题包
+  - type: input
+    id: license
+    attributes:
+      label: 许可（选填）
+      description: SPDX 标识，如 CC-BY-4.0
+  - type: textarea
+    id: package
+    attributes:
+      label: 主题包
+      description: 把在“方寸画廊”中导出的 ZIP 拖到这里，附件不超过 25 MB
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: 确认
+      options:
+        - label: 素材由本人创作，或已获得授权
+          required: true
