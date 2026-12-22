@@ -2,7 +2,7 @@
 """规范化外观包：读 App 导出的 ZIP，重写成仓库里的标准包 themes/<id>/<id>-<version>.zip。
 
 标准包与 Mac ThemeArchive.export 同格式：appearance.json（suzuThemeVersion: 1，写入 author）
-加 skins/ 下按角色命名、且被引用到的图片；官方外观另有 signature.txt（签名，不计入指纹）。按固定顺序、固定时间戳、不压缩写入，
+加 skins/ 下按角色命名、且被引用到的图片；用了场景的，另有 scenes/ 下的场景和它用到的模型，内容和文件名原样保留；官方外观另有 signature.txt（签名，不计入指纹）。按固定顺序、固定时间戳、不压缩写入，
 同样的内容得到逐字节相同的包，对已规范化的包再跑一次结果不变，sha256 才可复查。
 
 用法：
@@ -12,6 +12,7 @@
 """
 import hashlib
 import json
+import re
 import sys
 import zipfile
 from pathlib import Path
@@ -32,14 +33,15 @@ PIECES = {"topLeft", "top", "topRight", "left", "right", "bottomLeft", "bottom",
 
 
 SIG_FILE = "signature.txt"
+SCENES = "scenes/"
 DIGEST_VERSION = "suzu-theme-sig-v1"
 
 
 def package_digest(appearance_bytes, files):
-    """外观包指纹，三端共用：每行“包内路径 空格 SHA-256”，文件为 appearance.json 与引用的 skins/ 图片，
+    """外观包指纹，三端共用：每行“包内路径 空格 SHA-256”，文件为 appearance.json、引用的 skins/ 图片和 scenes/ 下的场景与模型，
     按路径排序，首行 suzu-theme-sig-v1，各行以换行结尾，对整段 UTF-8 文本取 SHA-256。签名文件不计入"""
     entries = {"appearance.json": appearance_bytes}
-    entries.update({"skins/" + n: d for n, d in files.items()})
+    entries.update({n if n.startswith(SCENES) else "skins/" + n: d for n, d in files.items()})
     text = DIGEST_VERSION + "\n" + "".join(f"{p} {hashlib.sha256(entries[p]).hexdigest()}\n" for p in sorted(entries))
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
@@ -61,7 +63,7 @@ def package_path(slug, m=None):
 
 
 def read_package(path):
-    """返回 (appearance 对象, {包内图片名: bytes})"""
+    """返回 (appearance 对象, {包内图片名: bytes})。场景和模型的键是完整的包内路径 scenes/…"""
     with zipfile.ZipFile(path) as z:
         a = json.loads(z.read("appearance.json"))
         if a.get("suzuThemeVersion") != 1:
@@ -85,6 +87,15 @@ def read_package(path):
                     raise SystemExit(f"{path}: 未知分块 {k}")
                 if v:
                     files[v] = get(v)
+        if a.get("sceneTheme"):
+            def scene_file(name):
+                if not re.fullmatch(r"[A-Za-z0-9_-][A-Za-z0-9._-]*", name) or ".." in name or SCENES + name not in names:
+                    raise SystemExit(f"{path}: 缺场景文件或文件名不合法：{name}")
+                files[SCENES + name] = z.read(SCENES + name)
+                return files[SCENES + name]
+            scene = json.loads(scene_file(a["sceneTheme"] + ".json"))
+            for model in scene.get("models") or []:
+                scene_file(model["file"])
     return a, files
 
 
@@ -117,6 +128,8 @@ def write_package(a, files, m, out):
         put("appearance.json", json.dumps(a, ensure_ascii=False, indent=2, sort_keys=True).encode("utf-8"))
         for name in sorted(renamed):
             put("skins/" + name, renamed[name])
+        for name in sorted(n for n in files if n.startswith(SCENES)):
+            put(name, files[name])
         if m.get("signature"):
             put(SIG_FILE, m["signature"].encode("ascii") + b"\n")
     if tmp.stat().st_size > LIMIT:

@@ -2,10 +2,10 @@
   "id": "frosted-glass",
   "name": "磨砂玻璃（概念版）",
   "author": "1zumiii",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "3.0.0",
   "tags": [],
   "description": "带磨砂质感与柔和光影的玻璃候选框。",
-  "packageDigest": "c4331c77796aca9a6bc7a63e8767bfd34a8770f71d2586aeea66b64ec972365d",
-  "signature": "WpXhCrlXsfo/lfQM4PNj4ZuI5iT7iJU2QYyLUGh8qTF0HanqDLLRoIuQ8o3jXGLEfBPJ2rZwD3Jm/u5pgRjMBg=="
+  "packageDigest": "6967f2942c0006aceb271f4dbb4239133177b72c4bb9cba25613a47eaef7a9db",
+  "signature": "uM3JKSvA4YqnzOW6SHB2kVuWB5cFVLsFeez4UvoY9EKWakH1FXxcYCDYJc1DXHZwwIHWCz6mPm8fm+f4bxKhBA=="
 }

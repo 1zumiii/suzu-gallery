@@ -74,7 +74,7 @@ def main():
         refs = {v for k, v in a.items() if isinstance(v, str) and (k.endswith("Image") or k.endswith("Source")) and v}
         for f in ("framePieces", "framePieceSources"):
             refs |= {v for v in (a.get(f) or {}).values() if v}
-        expect_names = {"appearance.json"} | {"skins/" + r for r in refs}
+        expect_names = {"appearance.json"} | {"skins/" + r for r in refs} | {n for n in files if n.startswith(pack.SCENES)}
         if t.get("signature"):
             expect_names.add(pack.SIG_FILE)
         if names != expect_names:

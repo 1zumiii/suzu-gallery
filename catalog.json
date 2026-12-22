@@ -6,14 +6,14 @@
       "id": "celestial-orrery",
       "name": "天界仪轨（概念版）",
       "author": "1zumiii",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minAppVersion": "3.0.0",
       "tags": [],
       "description": "金色星轨环绕候选框，中央悬浮着旋转的晶体。",
       "package": {
-        "path": "themes/celestial-orrery/celestial-orrery-1.0.0.zip",
-        "size": 2689,
-        "sha256": "3411adee2f8ddff053c06f5e83394e7ef837f4a7d21a7caf0fea25a96f8b373f"
+        "path": "themes/celestial-orrery/celestial-orrery-1.0.1.zip",
+        "size": 10284,
+        "sha256": "04282815409b46a2d7768eff5fea4f6cfa34c1004549d5079dc4591713659daa"
       },
       "previews": {
         "scene": "previews/celestial-orrery/scene.png"
@@ -112,8 +112,8 @@
         "widgetX": 8,
         "widgetY": 0
       },
-      "packageDigest": "2957721afa4383bd6ae633120ec52bb7d16f7658b1a783bfac6816941fac173e",
-      "signature": "68OqRA9pXQ6vGOhDuCskfpReXekHtknMFIbmg5PP4lSIWutCdM18YL2yMpRsX14KPww0B/zoM0ajR9muhEwkDA=="
+      "packageDigest": "eb36c57d02714c54b6f487ba9ecf30ed68682d05326f9448089df66688fb5fbe",
+      "signature": "Xu1PuUU1NNZhiSpdUoV1Aj5ORk01OLgon5cfdybwXkFs0PQGLWURu0H/ZD7p50e3/MEqiVlpe10EBKHTnY/OCQ=="
     },
     {
       "id": "cream-studio",
@@ -220,14 +220,14 @@
       "id": "frosted-glass",
       "name": "磨砂玻璃（概念版）",
       "author": "1zumiii",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minAppVersion": "3.0.0",
       "tags": [],
       "description": "带磨砂质感与柔和光影的玻璃候选框。",
       "package": {
-        "path": "themes/frosted-glass/frosted-glass-1.0.0.zip",
-        "size": 2686,
-        "sha256": "cbaad4a68adc2242de309703c48857ed1b2c7109915d562311f5b272daebf512"
+        "path": "themes/frosted-glass/frosted-glass-1.0.1.zip",
+        "size": 3674,
+        "sha256": "bf0e7fd5ee9919b36811ab7faba22ab750ac9828fe97eb02e400849365cd0c14"
       },
       "previews": {
         "scene": "previews/frosted-glass/scene.png"
@@ -326,8 +326,8 @@
         "widgetX": 8,
         "widgetY": 0
       },
-      "packageDigest": "c4331c77796aca9a6bc7a63e8767bfd34a8770f71d2586aeea66b64ec972365d",
-      "signature": "WpXhCrlXsfo/lfQM4PNj4ZuI5iT7iJU2QYyLUGh8qTF0HanqDLLRoIuQ8o3jXGLEfBPJ2rZwD3Jm/u5pgRjMBg=="
+      "packageDigest": "6967f2942c0006aceb271f4dbb4239133177b72c4bb9cba25613a47eaef7a9db",
+      "signature": "uM3JKSvA4YqnzOW6SHB2kVuWB5cFVLsFeez4UvoY9EKWakH1FXxcYCDYJc1DXHZwwIHWCz6mPm8fm+f4bxKhBA=="
     },
     {
       "id": "night-shift",
