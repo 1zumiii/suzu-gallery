@@ -113,6 +113,10 @@
               },
               "frameTop": {
                 "type": "string"
+              },
+              "scene": {
+                "type": "string",
+                "description": "场景外观渲染一帧的效果图，供网页展示，客户端直接用引擎画"
               }
             }
           },
@@ -127,7 +131,7 @@
         },
         "dependentRequired": {
           "signature": [
-            "contentDigest"
+            "packageDigest"
           ]
         }
       }

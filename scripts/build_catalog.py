@@ -7,7 +7,6 @@
 import argparse
 import hashlib
 import json
-import shutil
 import subprocess
 import tempfile
 import zipfile
@@ -59,9 +58,10 @@ def is_animated(z, a):
 
 def make_previews(slug, zip_path):
     target = ROOT / "previews" / slug
-    if target.exists():
-        shutil.rmtree(target)
-    target.mkdir(parents=True)
+    target.mkdir(parents=True, exist_ok=True)
+    for old in target.iterdir():
+        if old.name != "scene.png":   # 场景外观的效果图由渲染引擎出，这里生成不了，留着
+            old.unlink()
     with zipfile.ZipFile(zip_path) as z, tempfile.TemporaryDirectory(dir=ROOT / "tmp") as tmp:
         a = json.loads(z.read("appearance.json"))
         for role, name in preview_sources(a).items():

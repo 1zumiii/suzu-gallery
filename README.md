@@ -12,6 +12,8 @@
 | 樱下小憩 | `sakura-nap` | App 内置预设 |
 | 青岚夜班 | `night-shift` | |
 | 奶油画室 | `cream-studio` | |
+| 天界仪轨（概念版） | `celestial-orrery` | <img src="previews/celestial-orrery/scene.png" width="220" alt="天界仪轨"><br>场景外观，需要 Suzu 3.0.0 及以上版本 |
+| 磨砂玻璃（概念版） | `frosted-glass` | <img src="previews/frosted-glass/scene.png" width="165" alt="磨砂玻璃"><br>场景外观，需要 Suzu 3.0.0 及以上版本 |
 
 ## 在 App 中使用
 
@@ -38,7 +40,7 @@
 ```
 catalog.json        索引，客户端读取的唯一入口，由脚本生成
 themes/<id>/        theme.json（条目信息与签名）和规范化的外观包 <id>-<version>.zip
-previews/<id>/      卡片预览图（背景、挂件、顶边的第一帧，长边 480 像素）
+previews/<id>/      卡片预览图（背景、挂件、顶边的第一帧，长边 480 像素。场景外观为渲染一帧的 scene.png）
 schemas/            索引、外观条目和外观包的格式说明
 scripts/            打包、签名、校验和索引生成工具
 widgets/            预留：单独分发的挂件
