@@ -220,14 +220,14 @@
       "id": "frosted-glass",
       "name": "深海琉璃",
       "author": "1zumiii",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "3.0.0",
       "tags": [],
       "description": "深色底板配青色琉璃首选，柔光缓缓扫过。",
       "package": {
-        "path": "themes/frosted-glass/frosted-glass-1.1.0.zip",
-        "size": 3914,
-        "sha256": "0bb5529b566de07f0dd7840de7ed91d9791e52619ce8215ef7d1972eaa8b861c"
+        "path": "themes/frosted-glass/frosted-glass-1.1.1.zip",
+        "size": 3915,
+        "sha256": "34566f4f5b4f33ee784acd8a61486a194ea51bb121d254f002f4788d50418d77"
       },
       "previews": {
         "scene": "previews/frosted-glass/scene.png"
@@ -326,8 +326,8 @@
         "widgetX": 8,
         "widgetY": 0
       },
-      "packageDigest": "53cf612403e60891b9d376d6a227641cd6133dbb99c5ff4fe14d0dbbfbf712c1",
-      "signature": "0oEjPHtvczyeknSflVruQ8W9cviOkg3Xg+NGTcCecvI19OfEq6JFrFtb7tzjSSLYxhXC4zokj+p93JLKAXiABw=="
+      "packageDigest": "3a433e131ff98c87e5fd580e0e421657e507c0dd3a1b2db81012c47d374d3c83",
+      "signature": "6tYJgu/mRI1Fl1vcZJr3oy+dSK0T5EmyKCG0IohCJ7imXUDwY0SF8Y7TSBnsBqNJsdXNgBVlbTK4AXAn1/AiBw=="
     },
     {
       "id": "night-shift",
