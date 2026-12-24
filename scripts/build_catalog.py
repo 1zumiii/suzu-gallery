@@ -100,7 +100,7 @@ def build(previews=False):
             "animated": animated,
             "appearance": appearance,
         })
-        for k in ("packageDigest", "contentDigest", "signature", "license"):
+        for k in ("publishedAt", "packageDigest", "contentDigest", "signature", "license"):
             if manifest.get(k):
                 themes[-1][k] = manifest[k]
     catalog = {"schemaVersion": 1, "publicKey": PUBLIC_KEY, "themes": themes,

@@ -112,6 +112,7 @@
         "widgetX": 8,
         "widgetY": 0
       },
+      "publishedAt": "2026-12-23",
       "packageDigest": "eb36c57d02714c54b6f487ba9ecf30ed68682d05326f9448089df66688fb5fbe",
       "signature": "Xu1PuUU1NNZhiSpdUoV1Aj5ORk01OLgon5cfdybwXkFs0PQGLWURu0H/ZD7p50e3/MEqiVlpe10EBKHTnY/OCQ=="
     },
@@ -212,6 +213,7 @@
         "widgetX": -8,
         "widgetY": -10
       },
+      "publishedAt": "2026-12-19",
       "packageDigest": "2a540221a2a1c00b04050c4aed67a7c31754bd0a6d797db53faeae5caba6cf17",
       "contentDigest": "6bdfd9321f7adea7a93c8f362a8d1f1e8ca342e0e2d209a2c42f8a822ddf7f5c",
       "signature": "PKGiiBqfSsS7OqeCmDWqZP/Faywi9VmXsrulJHIJOh5jn+/yYGW/Pxjnsz1WkWKJWtqhB9pC6XW1sV6/90ZQDw=="
@@ -326,6 +328,7 @@
         "widgetX": 8,
         "widgetY": 0
       },
+      "publishedAt": "2026-12-23",
       "packageDigest": "3a433e131ff98c87e5fd580e0e421657e507c0dd3a1b2db81012c47d374d3c83",
       "signature": "6tYJgu/mRI1Fl1vcZJr3oy+dSK0T5EmyKCG0IohCJ7imXUDwY0SF8Y7TSBnsBqNJsdXNgBVlbTK4AXAn1/AiBw=="
     },
@@ -441,6 +444,7 @@
         "widgetX": -8,
         "widgetY": -2
       },
+      "publishedAt": "2026-12-19",
       "packageDigest": "4ee89f12e89240b9d2cf36bdec2e861177a662a5ce15b7ad8e12ceb7d47e48bd",
       "contentDigest": "a6750d343f0717ac4d4889887049f30faee7816cd7071de10825e5bda87d400f",
       "signature": "323iNjolqQURi1qKc5FgGb0b+SWnCAS6MTUE90FTR5cW33gD6Pecd0nHwSD+eLwHpCs14WwQINotr/oYnTYUCA=="
@@ -542,6 +546,7 @@
         "widgetX": -6,
         "widgetY": -5
       },
+      "publishedAt": "2026-12-19",
       "packageDigest": "d0d3d33e26f396aa38dddf7a3653feeb704d9cdd76a034ef9bd29dc43c8a229b",
       "contentDigest": "6fbea0cec03ac5f1fca915c78a3a7bdd20c599cc9608730308a4463e74084c46",
       "signature": "2oC1L+pqDsWtQjd5LzaOkJLeiPqZVAVPVTc1Y3+cp9K6YAJ5HZZ2xTyaaTndrJ02REwplQFziSA2WIyLyx+FBg=="
@@ -658,6 +663,7 @@
         "widgetX": -3,
         "widgetY": -1
       },
+      "publishedAt": "2026-12-19",
       "packageDigest": "591afbd89fd1d907e180de5af29a331cce55a8a6e9966dfd06bd6a6ba5a24b44",
       "contentDigest": "4186547b1c6810c5e8d6c1d0393ee1f0fc41750ec2ab0e1daa170c51157bd93f",
       "signature": "m3e4WUWY++Z400KLKJEvTNVbeIfwN95+UnecBMV0vW2ExSDm7ooBANtrNTVA0UVKh+kUwb/C4mczduo/EwAWBQ=="

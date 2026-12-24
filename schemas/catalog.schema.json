@@ -53,6 +53,11 @@
           "minAppVersion": {
             "type": "string"
           },
+          "publishedAt": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+            "description": "首次上架的日期"
+          },
           "license": {
             "type": "string",
             "description": "选填，SPDX 标识"
