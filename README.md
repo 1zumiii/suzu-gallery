@@ -13,7 +13,7 @@
 | 青岚夜班 | `night-shift` | |
 | 奶油画室 | `cream-studio` | |
 | 天界仪轨（概念版） | `celestial-orrery` | <img src="previews/celestial-orrery/scene.png" width="220" alt="天界仪轨"><br>场景外观，需要 Suzu 3.0.0 及以上版本 |
-| 磨砂玻璃（概念版） | `frosted-glass` | <img src="previews/frosted-glass/scene.png" width="165" alt="磨砂玻璃"><br>场景外观，需要 Suzu 3.0.0 及以上版本 |
+| 深海琉璃 | `frosted-glass` | <img src="previews/frosted-glass/scene.png" width="162" alt="深海琉璃"><br>场景外观，需要 Suzu 3.0.0 及以上版本 |
 
 ## 在 App 中使用
 

@@ -1,11 +1,11 @@
 {
   "id": "frosted-glass",
-  "name": "磨砂玻璃（概念版）",
+  "name": "深海琉璃",
   "author": "1zumiii",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "minAppVersion": "3.0.0",
   "tags": [],
-  "description": "带磨砂质感与柔和光影的玻璃候选框。",
-  "packageDigest": "6967f2942c0006aceb271f4dbb4239133177b72c4bb9cba25613a47eaef7a9db",
-  "signature": "uM3JKSvA4YqnzOW6SHB2kVuWB5cFVLsFeez4UvoY9EKWakH1FXxcYCDYJc1DXHZwwIHWCz6mPm8fm+f4bxKhBA=="
+  "description": "深色底板配青色琉璃首选，柔光缓缓扫过。",
+  "packageDigest": "53cf612403e60891b9d376d6a227641cd6133dbb99c5ff4fe14d0dbbfbf712c1",
+  "signature": "0oEjPHtvczyeknSflVruQ8W9cviOkg3Xg+NGTcCecvI19OfEq6JFrFtb7tzjSSLYxhXC4zokj+p93JLKAXiABw=="
 }

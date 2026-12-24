@@ -218,16 +218,16 @@
     },
     {
       "id": "frosted-glass",
-      "name": "磨砂玻璃（概念版）",
+      "name": "深海琉璃",
       "author": "1zumiii",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "minAppVersion": "3.0.0",
       "tags": [],
-      "description": "带磨砂质感与柔和光影的玻璃候选框。",
+      "description": "深色底板配青色琉璃首选，柔光缓缓扫过。",
       "package": {
-        "path": "themes/frosted-glass/frosted-glass-1.0.1.zip",
-        "size": 3674,
-        "sha256": "bf0e7fd5ee9919b36811ab7faba22ab750ac9828fe97eb02e400849365cd0c14"
+        "path": "themes/frosted-glass/frosted-glass-1.1.0.zip",
+        "size": 3914,
+        "sha256": "0bb5529b566de07f0dd7840de7ed91d9791e52619ce8215ef7d1972eaa8b861c"
       },
       "previews": {
         "scene": "previews/frosted-glass/scene.png"
@@ -326,8 +326,8 @@
         "widgetX": 8,
         "widgetY": 0
       },
-      "packageDigest": "6967f2942c0006aceb271f4dbb4239133177b72c4bb9cba25613a47eaef7a9db",
-      "signature": "uM3JKSvA4YqnzOW6SHB2kVuWB5cFVLsFeez4UvoY9EKWakH1FXxcYCDYJc1DXHZwwIHWCz6mPm8fm+f4bxKhBA=="
+      "packageDigest": "53cf612403e60891b9d376d6a227641cd6133dbb99c5ff4fe14d0dbbfbf712c1",
+      "signature": "0oEjPHtvczyeknSflVruQ8W9cviOkg3Xg+NGTcCecvI19OfEq6JFrFtb7tzjSSLYxhXC4zokj+p93JLKAXiABw=="
     },
     {
       "id": "night-shift",
