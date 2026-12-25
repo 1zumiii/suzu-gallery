@@ -1,12 +1,12 @@
 {
   "id": "celestial-orrery",
-  "name": "天界仪轨（概念版）",
+  "name": "天界仪轨",
   "author": "1zumiii",
-  "version": "1.0.1",
-  "minAppVersion": "3.0.0",
+  "version": "1.1.0",
+  "minAppVersion": "3.3.0",
   "publishedAt": "2026-12-23",
   "tags": [],
   "description": "金色星轨环绕候选框，中央悬浮着旋转的晶体。",
-  "packageDigest": "eb36c57d02714c54b6f487ba9ecf30ed68682d05326f9448089df66688fb5fbe",
-  "signature": "Xu1PuUU1NNZhiSpdUoV1Aj5ORk01OLgon5cfdybwXkFs0PQGLWURu0H/ZD7p50e3/MEqiVlpe10EBKHTnY/OCQ=="
+  "packageDigest": "5e261596f0f950e191d1db5d7bfd46300623b5af36ee957c5eab89bd6cab9f67",
+  "signature": "5X99w7brPabgiSXek8CraG69V2GkbgHItHipXjmvLQqRKtb9QrFgHnQhAxNapZaMzmlXIC8TFK5NAL3cKvbJAg=="
 }

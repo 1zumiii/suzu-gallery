@@ -1,0 +1,12 @@
+{
+  "id": "cathode-ray",
+  "name": "阴极射线",
+  "author": "1zumiii",
+  "version": "1.0.0",
+  "minAppVersion": "3.3.0",
+  "publishedAt": "2026-12-26",
+  "tags": [],
+  "description": "深色金属外壳与网格屏幕，选中的候选泛起橙红辉光，文字轻微抖动。",
+  "packageDigest": "5ef11db55d43e544f95e265ba3896fb4b94efa1bc4429f8b508ea522addb158c",
+  "signature": "Q8AdJIbGNICPi27rmEioj9GZfxplMA4ohFcwWC//NricVlSpkD2Yb81MCZhT1r7I/rENDCPfLitvzfwekSr8BQ=="
+}

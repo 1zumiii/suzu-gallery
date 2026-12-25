@@ -1,0 +1,12 @@
+{
+  "id": "alchemy",
+  "name": "炼金工坊",
+  "author": "1zumiii",
+  "version": "1.0.0",
+  "minAppVersion": "3.3.0",
+  "publishedAt": "2026-12-26",
+  "tags": [],
+  "description": "像素风格的炼金装置，切换候选时药液随之流动，文字颜色随液面变化。",
+  "packageDigest": "98378eb173a67257c9c74e5dd9e20ac35ff0936b6879b0e180d1f411bdbf319d",
+  "signature": "RPFIagyxZAEjKKCoQYFu2iexBz2nVH2PPWziEyjcReh0+RZbc5jdxGYBJ+VbSblE8pkUhT9jfL9YytalCNe5Ag=="
+}
