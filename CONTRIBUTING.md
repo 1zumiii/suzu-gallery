@@ -4,6 +4,8 @@
 
 <p align="center"><img src="docs/editor.png" width="656" alt="Suzu 设置中的方寸绘境页"></p>
 
+场景外观也可以由 Agent 通过 MCP 制作，见 [README](README.md#用-mcp-让-agent-设计主题)。
+
 制作完成后，在“方寸画廊”中点“保存当前外观”，再从卡片菜单选“导出外观包…”，得到一个 ZIP 文件。导出的主题包只包含设置和用到的图片。
 
 分享前确认以下几点：
