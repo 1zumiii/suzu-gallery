@@ -16,6 +16,7 @@
 | 深海琉璃 | `frosted-glass` | <img src="previews/frosted-glass/scene.png" width="162" alt="深海琉璃"><br>场景外观，需要 Suzu 3.0.0 及以上版本 |
 | 炼金工坊 | `alchemy` | <img src="previews/alchemy/scene.png" width="260" alt="炼金工坊"><br>场景外观，需要 Suzu 3.3.0 及以上版本 |
 | 阴极射线 | `cathode-ray` | <img src="previews/cathode-ray/scene.png" width="192" alt="阴极射线"><br>场景外观，需要 Suzu 3.3.0 及以上版本 |
+| 回响 | `echo` | <img src="previews/echo/scene.png" width="220" alt="回响"><br>场景外观，需要 Suzu 3.4.0 及以上版本 |
 
 ## 在 App 中使用
 
