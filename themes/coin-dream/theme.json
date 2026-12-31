@@ -1,0 +1,12 @@
+{
+  "id": "coin-dream",
+  "name": "投币梦游",
+  "author": "1zumiii",
+  "version": "1.0.0",
+  "minAppVersion": "3.7.0",
+  "publishedAt": "2026-12-31",
+  "tags": [],
+  "description": "像素街机候选框，摇杆随切换候选摆动。灯管上的猫停下来会打瞌睡，继续输入时惊醒。",
+  "packageDigest": "2bcdbbae58754119e03581a40428c65af71820db0bdbfe098ec4ac995edad5c8",
+  "signature": "Ki+wJk8WheGq12JJOG2EwYdSqWKtnndEPfIbH0Oh/+55the+NAUMRvnHMr8f5YRGExJR9a1p8EV7QHWsowCCBA=="
+}

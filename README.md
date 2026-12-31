@@ -8,6 +8,7 @@
 
 | 外观 | id | 说明 |
 |---|---|---|
+| 投币梦游 | `coin-dream` | <img src="previews/coin-dream/scene.png" width="228" alt="投币梦游"><br>场景外观，需要 Suzu 3.7.0 及以上版本 |
 | 流溢 | `emanation` | <img src="previews/emanation/scene.png" width="205" alt="流溢"><br>场景外观，需要 Suzu 3.4.0 及以上版本 |
 | 回响 | `echo` | <img src="previews/echo/scene.png" width="220" alt="回响"><br>场景外观，需要 Suzu 3.4.0 及以上版本 |
 | 阴极射线 | `cathode-ray` | <img src="previews/cathode-ray/scene.png" width="192" alt="阴极射线"><br>场景外观，需要 Suzu 3.3.0 及以上版本 |
